@@ -1,0 +1,13 @@
+{
+  "name": "social-post-reader",
+  "description": "Read social media posts and videos with Claude",
+  "owner": { "name": "HamdanAlhajeri" },
+  "plugins": [
+    {
+      "name": "social-post-reader",
+      "source": "./",
+      "description": "Lets Claude read social media posts and videos: caption, transcript, on-screen text and what's shown. Free and local, no API key.",
+      "category": "productivity"
+    }
+  ]
+}

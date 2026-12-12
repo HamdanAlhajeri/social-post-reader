@@ -1,0 +1,9 @@
+{
+  "name": "social-post-reader",
+  "description": "Lets Claude read social media posts and videos: caption, transcript, on-screen text and what's shown. Free and local, no API key.",
+  "version": "1.0.0",
+  "author": { "name": "HamdanAlhajeri", "url": "https://github.com/HamdanAlhajeri" },
+  "repository": "https://github.com/HamdanAlhajeri/social-post-reader",
+  "license": "MIT",
+  "keywords": ["video", "transcript", "tiktok", "instagram", "youtube", "whisper", "yt-dlp"]
+}
